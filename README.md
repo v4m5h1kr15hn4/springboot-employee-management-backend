@@ -2,9 +2,7 @@
 
 ![Java](https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0.5-brightgreen?style=for-the-badge&logo=springboot&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Latest-blue?style=for-the-badge&logo=postgresql&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
 Built a monolithic Employee Management System using Spring Boot, providing REST APIs to manage employees, departments, and locations.
 
@@ -239,7 +237,3 @@ Make sure you have the following installed:
 
 ---
 ---
-
-## License
-
-[MIT](https://opensource.org/license/mit/)
